@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center">
+<h1 class="display-8">Haloo Selamat Datang 👋🙂</h1>
+<p class="lead">Ini adalah website sederhana menggunakan Flask.</p>
+
+    <img src="{{ url_for('static', filename='images/palll.jpg') }}" 
+    alt="Foto Profil" 
+        class="img-fluid rounded shadow-lg mt-4" 
+        style="max-width: 230px;">
+</div>
+{% endblock %}
